@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Summer.fi - governance v2 contest details
 
 - Join [Sherlock Discord](https://discord.gg/MABEWyASkp)
@@ -147,4 +148,6 @@ The StakingRewardsManagerBase is forked from the Synthetix rewards contract and 
 - [summer-earn-protocol/packages/rewards-contracts/src/contracts/StakingRewardsManagerBase.sol](summer-earn-protocol/packages/rewards-contracts/src/contracts/StakingRewardsManagerBase.sol)
 
 
+=======
+>>>>>>> c52735802fd047ad19bca405ff4b1e77da373493
 "# Summer.fi---governance-v2" 
